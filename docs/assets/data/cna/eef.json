@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-21T05:42:23.961093+00:00",
+  "generatedAt": "2026-11-22T05:07:31.181847+00:00",
   "cna": {
     "name": "EEF",
     "slug": "eef",
-    "rank": 39,
-    "window30SecondsPerCve": 37565.217391304344,
-    "window90SecondsPerCve": 34255.506607929514,
-    "totalEvents": 405,
+    "rank": 40,
+    "window30SecondsPerCve": 38117.64705882353,
+    "window90SecondsPerCve": 33956.33187772926,
+    "totalEvents": 407,
     "consistencyScore": 0,
     "consistencyGrade": "F",
-    "consistencyMedianSeconds": 167.0,
-    "consistencyP90Seconds": 230252.1,
-    "percentileFaster": 88
+    "consistencyMedianSeconds": 168.5,
+    "consistencyP90Seconds": 230101.5,
+    "percentileFaster": 87
   },
   "trend": [
     {
@@ -95,14 +95,14 @@
     {
       "date": "2026-11-01",
       "p50IntervalSeconds": 6969.5,
-      "p90IntervalSeconds": 195854.60000000003,
-      "eventCount": 28
+      "p90IntervalSeconds": 185962.20000000007,
+      "eventCount": 30
     }
   ],
   "metrics": {
-    "p50Seconds": 167.0,
-    "p90Seconds": 230252.1,
-    "trimmedCount": 363
+    "p50Seconds": 168.5,
+    "p90Seconds": 230101.5,
+    "trimmedCount": 365
   },
   "severity": {
     "summary": {
@@ -112,9 +112,9 @@
         "p90Seconds": 99454.8
       },
       "HIGH": {
-        "count": 161,
-        "medianSeconds": 154.0,
-        "p90Seconds": 320237.0
+        "count": 163,
+        "medianSeconds": 168.0,
+        "p90Seconds": 315655.00000000023
       },
       "MEDIUM": {
         "count": 149,
@@ -2955,6 +2955,20 @@
         "severity": "MEDIUM",
         "severityValue": 2,
         "timeToPublishSeconds": 119291.0
+      },
+      {
+        "date": "2026-11-21",
+        "cveId": "CVE-2026-129344",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 72874.0
+      },
+      {
+        "date": "2026-11-21",
+        "cveId": "CVE-2026-128361",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 636.0
       }
     ]
   },
@@ -2963,8 +2977,8 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 1435.2159468438538,
-      "totalEvents": 9643,
+      "window30SecondsPerCve": 1336.0824742268042,
+      "totalEvents": 9871,
       "percentileFaster": 100
     },
     {
@@ -3011,8 +3025,8 @@
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 7,
-      "window30SecondsPerCve": 4523.560209424084,
-      "totalEvents": 17832,
+      "window30SecondsPerCve": 4408.163265306122,
+      "totalEvents": 17862,
       "percentileFaster": 98
     },
     {
@@ -3043,8 +3057,8 @@
       "cna": "Wordfence",
       "slug": "wordfence",
       "rank": 11,
-      "window30SecondsPerCve": 9062.937062937062,
-      "totalEvents": 8110,
+      "window30SecondsPerCve": 8049.689440993789,
+      "totalEvents": 8147,
       "percentileFaster": 97
     },
     {
@@ -3104,19 +3118,19 @@
       "percentileFaster": 94
     },
     {
-      "cna": "WPScan",
-      "slug": "wpscan",
+      "cna": "cisco",
+      "slug": "cisco",
       "rank": 19,
-      "window30SecondsPerCve": 15709.09090909091,
-      "totalEvents": 3958,
+      "window30SecondsPerCve": 16301.88679245283,
+      "totalEvents": 4000,
       "percentileFaster": 94
     },
     {
-      "cna": "cisco",
-      "slug": "cisco",
+      "cna": "WPScan",
+      "slug": "wpscan",
       "rank": 20,
-      "window30SecondsPerCve": 16301.88679245283,
-      "totalEvents": 4000,
+      "window30SecondsPerCve": 16615.384615384617,
+      "totalEvents": 3966,
       "percentileFaster": 94
     }
   ]

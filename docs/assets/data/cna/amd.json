@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-21T05:42:22.750530+00:00",
+  "generatedAt": "2026-11-22T05:07:29.159680+00:00",
   "cna": {
     "name": "AMD",
     "slug": "amd",
-    "rank": 52,
-    "window30SecondsPerCve": 60279.06976744186,
-    "window90SecondsPerCve": 155520.0,
-    "totalEvents": 657,
+    "rank": 50,
+    "window30SecondsPerCve": 54000.0,
+    "window90SecondsPerCve": 141381.81818181818,
+    "totalEvents": 662,
     "consistencyScore": 0,
     "consistencyGrade": "F",
     "consistencyMedianSeconds": 36.0,
-    "consistencyP90Seconds": 277163.0,
-    "percentileFaster": 83
+    "consistencyP90Seconds": 344488.0,
+    "percentileFaster": 84
   },
   "trend": [
     {
@@ -310,15 +310,15 @@
     },
     {
       "date": "2026-11-01",
-      "p50IntervalSeconds": 19.0,
-      "p90IntervalSeconds": 1389.8000000000025,
-      "eventCount": 43
+      "p50IntervalSeconds": 34.5,
+      "p90IntervalSeconds": 17019.80000000022,
+      "eventCount": 48
     }
   ],
   "metrics": {
     "p50Seconds": 36.0,
-    "p90Seconds": 277163.0,
-    "trimmedCount": 623
+    "p90Seconds": 344488.0,
+    "trimmedCount": 628
   },
   "severity": {
     "summary": {
@@ -328,14 +328,14 @@
         "p90Seconds": 30244.100000000777
       },
       "MEDIUM": {
-        "count": 165,
-        "medianSeconds": 49.0,
-        "p90Seconds": 884003.7999999982
+        "count": 168,
+        "medianSeconds": 55.0,
+        "p90Seconds": 785203.9000000037
       },
       "HIGH": {
-        "count": 149,
-        "medianSeconds": 123.0,
-        "p90Seconds": 166019.60000000024
+        "count": 150,
+        "medianSeconds": 131.0,
+        "p90Seconds": 194175.39999999906
       },
       "LOW": {
         "count": 48,
@@ -343,9 +343,9 @@
         "p90Seconds": 932684.5
       },
       "CRITICAL": {
-        "count": 6,
-        "medianSeconds": 18.5,
-        "p90Seconds": 2030119.0
+        "count": 7,
+        "medianSeconds": 25.0,
+        "p90Seconds": 1624207.6000000015
       }
     },
     "points": [
@@ -4940,6 +4940,41 @@
         "severity": "MEDIUM",
         "severityValue": 2,
         "timeToPublishSeconds": 43.0
+      },
+      {
+        "date": "2026-11-21",
+        "cveId": "CVE-2025-61963",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 760127.0
+      },
+      {
+        "date": "2026-11-21",
+        "cveId": "CVE-2026-0462",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 373.0
+      },
+      {
+        "date": "2026-11-21",
+        "cveId": "CVE-2026-40671",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 310.0
+      },
+      {
+        "date": "2026-11-21",
+        "cveId": "CVE-2026-28235",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 408.0
+      },
+      {
+        "date": "2026-11-21",
+        "cveId": "CVE-2026-74127",
+        "severity": "CRITICAL",
+        "severityValue": 4,
+        "timeToPublishSeconds": 368.0
       }
     ]
   },
@@ -4948,8 +4983,8 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 1435.2159468438538,
-      "totalEvents": 9643,
+      "window30SecondsPerCve": 1336.0824742268042,
+      "totalEvents": 9871,
       "percentileFaster": 100
     },
     {
@@ -4996,8 +5031,8 @@
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 7,
-      "window30SecondsPerCve": 4523.560209424084,
-      "totalEvents": 17832,
+      "window30SecondsPerCve": 4408.163265306122,
+      "totalEvents": 17862,
       "percentileFaster": 98
     },
     {
@@ -5028,8 +5063,8 @@
       "cna": "Wordfence",
       "slug": "wordfence",
       "rank": 11,
-      "window30SecondsPerCve": 9062.937062937062,
-      "totalEvents": 8110,
+      "window30SecondsPerCve": 8049.689440993789,
+      "totalEvents": 8147,
       "percentileFaster": 97
     },
     {
@@ -5089,19 +5124,19 @@
       "percentileFaster": 94
     },
     {
-      "cna": "WPScan",
-      "slug": "wpscan",
+      "cna": "cisco",
+      "slug": "cisco",
       "rank": 19,
-      "window30SecondsPerCve": 15709.09090909091,
-      "totalEvents": 3958,
+      "window30SecondsPerCve": 16301.88679245283,
+      "totalEvents": 4000,
       "percentileFaster": 94
     },
     {
-      "cna": "cisco",
-      "slug": "cisco",
+      "cna": "WPScan",
+      "slug": "wpscan",
       "rank": 20,
-      "window30SecondsPerCve": 16301.88679245283,
-      "totalEvents": 4000,
+      "window30SecondsPerCve": 16615.384615384617,
+      "totalEvents": 3966,
       "percentileFaster": 94
     }
   ]
