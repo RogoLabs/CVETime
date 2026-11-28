@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-27T06:46:56.805979+00:00",
+  "generatedAt": "2026-11-28T06:23:42.083492+00:00",
   "cna": {
     "name": "zephyr",
     "slug": "zephyr",
-    "rank": 36,
-    "window30SecondsPerCve": 34560.0,
-    "window90SecondsPerCve": 47705.52147239264,
-    "totalEvents": 387,
+    "rank": 34,
+    "window30SecondsPerCve": 33230.769230769234,
+    "window90SecondsPerCve": 47414.634146341465,
+    "totalEvents": 390,
     "consistencyScore": 0,
     "consistencyGrade": "F",
-    "consistencyMedianSeconds": 555.0,
-    "consistencyP90Seconds": 1145503.5,
+    "consistencyMedianSeconds": 536.0,
+    "consistencyP90Seconds": 1135352.3999999997,
     "percentileFaster": 89
   },
   "trend": [
@@ -275,14 +275,14 @@
     {
       "date": "2026-11-01",
       "p50IntervalSeconds": 2.0,
-      "p90IntervalSeconds": 96820.39999999997,
-      "eventCount": 73
+      "p90IntervalSeconds": 100565.5,
+      "eventCount": 76
     }
   ],
   "metrics": {
-    "p50Seconds": 555.0,
-    "p90Seconds": 1145503.5,
-    "trimmedCount": 366
+    "p50Seconds": 536.0,
+    "p90Seconds": 1135352.3999999997,
+    "trimmedCount": 369
   },
   "severity": {
     "summary": {
@@ -297,9 +297,9 @@
         "p90Seconds": 3364314.4
       },
       "MEDIUM": {
-        "count": 194,
+        "count": 196,
         "medianSeconds": 912.0,
-        "p90Seconds": 542624.6000000002
+        "p90Seconds": 539721.0
       },
       "HIGH": {
         "count": 124,
@@ -307,9 +307,9 @@
         "p90Seconds": 2222010.3000000003
       },
       "LOW": {
-        "count": 41,
+        "count": 42,
         "medianSeconds": 2.0,
-        "p90Seconds": 171139.0
+        "p90Seconds": 163377.6999999999
       }
     },
     "points": [
@@ -3014,6 +3014,27 @@
         "severity": "MEDIUM",
         "severityValue": 2,
         "timeToPublishSeconds": 2.0
+      },
+      {
+        "date": "2026-11-27",
+        "cveId": "CVE-2026-102962",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 155682.0
+      },
+      {
+        "date": "2026-11-27",
+        "cveId": "CVE-2026-104928",
+        "severity": "LOW",
+        "severityValue": 1,
+        "timeToPublishSeconds": 2.0
+      },
+      {
+        "date": "2026-11-27",
+        "cveId": "CVE-2026-102963",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 1.0
       }
     ]
   },
@@ -3022,8 +3043,8 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 1117.7231565329885,
-      "totalEvents": 10462,
+      "window30SecondsPerCve": 1101.5724606884828,
+      "totalEvents": 10527,
       "percentileFaster": 100
     },
     {
@@ -3038,8 +3059,8 @@
       "cna": "Patchstack",
       "slug": "patchstack",
       "rank": 3,
-      "window30SecondsPerCve": 3531.3351498637603,
-      "totalEvents": 14134,
+      "window30SecondsPerCve": 3507.44248985115,
+      "totalEvents": 14148,
       "percentileFaster": 99
     },
     {
@@ -3054,8 +3075,8 @@
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 5,
-      "window30SecondsPerCve": 4263.1578947368425,
-      "totalEvents": 18045,
+      "window30SecondsPerCve": 4228.384991843393,
+      "totalEvents": 18053,
       "percentileFaster": 99
     },
     {
@@ -3094,8 +3115,8 @@
       "cna": "apache",
       "slug": "apache",
       "rank": 10,
-      "window30SecondsPerCve": 7491.329479768786,
-      "totalEvents": 3218,
+      "window30SecondsPerCve": 7448.275862068966,
+      "totalEvents": 3220,
       "percentileFaster": 97
     },
     {
@@ -3107,19 +3128,19 @@
       "percentileFaster": 97
     },
     {
-      "cna": "redhat",
-      "slug": "redhat",
+      "cna": "dell",
+      "slug": "dell",
       "rank": 12,
-      "window30SecondsPerCve": 10285.714285714286,
-      "totalEvents": 7552,
+      "window30SecondsPerCve": 9893.129770992366,
+      "totalEvents": 2365,
       "percentileFaster": 96
     },
     {
-      "cna": "dell",
-      "slug": "dell",
+      "cna": "redhat",
+      "slug": "redhat",
       "rank": 13,
-      "window30SecondsPerCve": 10409.638554216868,
-      "totalEvents": 2304,
+      "window30SecondsPerCve": 9969.23076923077,
+      "totalEvents": 7564,
       "percentileFaster": 96
     },
     {
