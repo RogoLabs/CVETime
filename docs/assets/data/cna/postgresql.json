@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-29T05:41:31.079706+00:00",
+  "generatedAt": "2026-11-30T06:15:27.201114+00:00",
   "cna": {
     "name": "PostgreSQL",
     "slug": "postgresql",
-    "rank": 37,
-    "window30SecondsPerCve": 35506.849315068495,
-    "window90SecondsPerCve": 85450.54945054946,
-    "totalEvents": 187,
+    "rank": 41,
+    "window30SecondsPerCve": 38686.567164179105,
+    "window90SecondsPerCve": 83612.90322580645,
+    "totalEvents": 189,
     "consistencyScore": 0,
     "consistencyGrade": "F",
     "consistencyMedianSeconds": 1.0,
-    "consistencyP90Seconds": 1623279.5,
-    "percentileFaster": 88
+    "consistencyP90Seconds": 1572752.5000000028,
+    "percentileFaster": 87
   },
   "trend": [
     {
@@ -162,13 +162,13 @@
       "date": "2026-11-01",
       "p50IntervalSeconds": 1.0,
       "p90IntervalSeconds": 1.0,
-      "eventCount": 55
+      "eventCount": 57
     }
   ],
   "metrics": {
     "p50Seconds": 1.0,
-    "p90Seconds": 1623279.5,
-    "trimmedCount": 176
+    "p90Seconds": 1572752.5000000028,
+    "trimmedCount": 178
   },
   "severity": {
     "summary": {
@@ -178,9 +178,9 @@
         "p90Seconds": 4110215.0
       },
       "HIGH": {
-        "count": 100,
+        "count": 101,
         "medianSeconds": 1.0,
-        "p90Seconds": 1757417.3000000007
+        "p90Seconds": 1749597.0
       },
       "LOW": {
         "count": 9,
@@ -188,9 +188,9 @@
         "p90Seconds": 2188243.600000001
       },
       "MEDIUM": {
-        "count": 61,
+        "count": 62,
         "medianSeconds": 1.0,
-        "p90Seconds": 1006934.0
+        "p90Seconds": 1001311.6
       }
     },
     "points": [
@@ -1495,6 +1495,20 @@
         "severity": "HIGH",
         "severityValue": 3,
         "timeToPublishSeconds": 1.0
+      },
+      {
+        "date": "2026-11-29",
+        "cveId": "CVE-2026-138404",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 329730.0
+      },
+      {
+        "date": "2026-11-29",
+        "cveId": "CVE-2026-138406",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 1.0
       }
     ]
   },
@@ -1503,8 +1517,8 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 1113.4020618556701,
-      "totalEvents": 10537,
+      "window30SecondsPerCve": 1155.5951850200624,
+      "totalEvents": 10560,
       "percentileFaster": 100
     },
     {
@@ -1516,19 +1530,19 @@
       "percentileFaster": 100
     },
     {
-      "cna": "Patchstack",
-      "slug": "patchstack",
+      "cna": "VulDB",
+      "slug": "vuldb",
       "rank": 3,
-      "window30SecondsPerCve": 3507.44248985115,
-      "totalEvents": 14148,
+      "window30SecondsPerCve": 3428.5714285714284,
+      "totalEvents": 18204,
       "percentileFaster": 99
     },
     {
-      "cna": "VulDB",
-      "slug": "vuldb",
+      "cna": "Patchstack",
+      "slug": "patchstack",
       "rank": 4,
-      "window30SecondsPerCve": 3903.614457831325,
-      "totalEvents": 18110,
+      "window30SecondsPerCve": 3507.44248985115,
+      "totalEvents": 14148,
       "percentileFaster": 99
     },
     {
@@ -1596,19 +1610,19 @@
       "percentileFaster": 96
     },
     {
-      "cna": "redhat",
-      "slug": "redhat",
+      "cna": "mozilla",
+      "slug": "mozilla",
       "rank": 13,
-      "window30SecondsPerCve": 9969.23076923077,
-      "totalEvents": 7564,
+      "window30SecondsPerCve": 10579.591836734693,
+      "totalEvents": 1558,
       "percentileFaster": 96
     },
     {
-      "cna": "mozilla",
-      "slug": "mozilla",
+      "cna": "redhat",
+      "slug": "redhat",
       "rank": 14,
-      "window30SecondsPerCve": 10579.591836734693,
-      "totalEvents": 1558,
+      "window30SecondsPerCve": 11469.026548672566,
+      "totalEvents": 7565,
       "percentileFaster": 96
     },
     {
