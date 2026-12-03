@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-02T20:10:18.943759+00:00",
+  "generatedAt": "2026-12-03T23:50:30.541401+00:00",
   "cna": {
     "name": "ProgressSoftware",
     "slug": "progresssoftware",
-    "rank": 41,
-    "window30SecondsPerCve": 37565.217391304344,
-    "window90SecondsPerCve": 53627.58620689655,
-    "totalEvents": 375,
+    "rank": 55,
+    "window30SecondsPerCve": 50823.529411764706,
+    "window90SecondsPerCve": 53260.27397260274,
+    "totalEvents": 378,
     "consistencyScore": 0,
     "consistencyGrade": "F",
-    "consistencyMedianSeconds": 115.5,
-    "consistencyP90Seconds": 1120012.9,
-    "percentileFaster": 87
+    "consistencyMedianSeconds": 116.0,
+    "consistencyP90Seconds": 1119572.8,
+    "percentileFaster": 83
   },
   "trend": [
     {
@@ -229,24 +229,30 @@
       "p50IntervalSeconds": 206.0,
       "p90IntervalSeconds": 63491.70000000008,
       "eventCount": 48
+    },
+    {
+      "date": "2026-12-01",
+      "p50IntervalSeconds": 144.0,
+      "p90IntervalSeconds": 547167.2000000001,
+      "eventCount": 3
     }
   ],
   "metrics": {
-    "p50Seconds": 115.5,
-    "p90Seconds": 1120012.9,
-    "trimmedCount": 338
+    "p50Seconds": 116.0,
+    "p90Seconds": 1119572.8,
+    "trimmedCount": 341
   },
   "severity": {
     "summary": {
       "HIGH": {
-        "count": 224,
-        "medianSeconds": 121.0,
-        "p90Seconds": 1115537.8
+        "count": 226,
+        "medianSeconds": 125.0,
+        "p90Seconds": 1114633.0
       },
       "MEDIUM": {
-        "count": 90,
-        "medianSeconds": 102.5,
-        "p90Seconds": 1129984.8000000014
+        "count": 91,
+        "medianSeconds": 109.0,
+        "p90Seconds": 1112403.0
       },
       "CRITICAL": {
         "count": 54,
@@ -2877,6 +2883,27 @@
         "severity": "HIGH",
         "severityValue": 3,
         "timeToPublishSeconds": 1036020.0
+      },
+      {
+        "date": "2026-12-03",
+        "cveId": "CVE-2026-138702",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 683923.0
+      },
+      {
+        "date": "2026-12-03",
+        "cveId": "CVE-2026-138703",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 144.0
+      },
+      {
+        "date": "2026-12-03",
+        "cveId": "CVE-2026-138701",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 116.0
       }
     ]
   },
@@ -2885,40 +2912,40 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 1005.0407134548275,
-      "totalEvents": 10961,
+      "window30SecondsPerCve": 1008.5603112840467,
+      "totalEvents": 11046,
       "percentileFaster": 100
     },
     {
       "cna": "Linux",
       "slug": "linux",
       "rank": 2,
-      "window30SecondsPerCve": 2170.854271356784,
-      "totalEvents": 15229,
+      "window30SecondsPerCve": 1599.0129549660703,
+      "totalEvents": 15671,
       "percentileFaster": 100
     },
     {
       "cna": "GitHub_M",
       "slug": "github-m",
       "rank": 3,
-      "window30SecondsPerCve": 2191.039729501268,
-      "totalEvents": 23005,
+      "window30SecondsPerCve": 2085.277554304103,
+      "totalEvents": 23104,
       "percentileFaster": 99
     },
     {
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 4,
-      "window30SecondsPerCve": 3172.5826193390453,
-      "totalEvents": 18327,
+      "window30SecondsPerCve": 2989.61937716263,
+      "totalEvents": 18385,
       "percentileFaster": 99
     },
     {
       "cna": "microsoft",
       "slug": "microsoft",
       "rank": 5,
-      "window30SecondsPerCve": 4069.0737833594976,
-      "totalEvents": 7304,
+      "window30SecondsPerCve": 4160.513643659711,
+      "totalEvents": 7306,
       "percentileFaster": 99
     },
     {
@@ -2941,24 +2968,24 @@
       "cna": "ibm",
       "slug": "ibm",
       "rank": 8,
-      "window30SecondsPerCve": 7101.369863013699,
-      "totalEvents": 5722,
+      "window30SecondsPerCve": 5785.714285714285,
+      "totalEvents": 5805,
       "percentileFaster": 98
     },
     {
       "cna": "apache",
       "slug": "apache",
       "rank": 9,
-      "window30SecondsPerCve": 7363.636363636364,
-      "totalEvents": 3271,
+      "window30SecondsPerCve": 5837.8378378378375,
+      "totalEvents": 3366,
       "percentileFaster": 97
     },
     {
       "cna": "Wordfence",
       "slug": "wordfence",
       "rank": 10,
-      "window30SecondsPerCve": 7737.313432835821,
-      "totalEvents": 8260,
+      "window30SecondsPerCve": 7668.639053254438,
+      "totalEvents": 8273,
       "percentileFaster": 97
     },
     {
@@ -2981,8 +3008,8 @@
       "cna": "redhat",
       "slug": "redhat",
       "rank": 13,
-      "window30SecondsPerCve": 9290.322580645161,
-      "totalEvents": 7623,
+      "window30SecondsPerCve": 9126.760563380281,
+      "totalEvents": 7635,
       "percentileFaster": 96
     },
     {
@@ -3013,8 +3040,8 @@
       "cna": "Joomla",
       "slug": "joomla",
       "rank": 17,
-      "window30SecondsPerCve": 15069.767441860466,
-      "totalEvents": 697,
+      "window30SecondsPerCve": 14811.42857142857,
+      "totalEvents": 704,
       "percentileFaster": 95
     },
     {
@@ -3026,19 +3053,19 @@
       "percentileFaster": 95
     },
     {
-      "cna": "zdi",
-      "slug": "zdi",
+      "cna": "JetBrains",
+      "slug": "jetbrains",
       "rank": 19,
-      "window30SecondsPerCve": 16200.0,
-      "totalEvents": 2624,
+      "window30SecondsPerCve": 15901.840490797545,
+      "totalEvents": 473,
       "percentileFaster": 94
     },
     {
-      "cna": "cisco",
-      "slug": "cisco",
+      "cna": "zdi",
+      "slug": "zdi",
       "rank": 20,
-      "window30SecondsPerCve": 16301.88679245283,
-      "totalEvents": 4000,
+      "window30SecondsPerCve": 16200.0,
+      "totalEvents": 2624,
       "percentileFaster": 94
     }
   ]

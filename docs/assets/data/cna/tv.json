@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-02T20:10:20.242061+00:00",
+  "generatedAt": "2026-12-03T23:50:31.311278+00:00",
   "cna": {
     "name": "TV",
     "slug": "tv",
-    "rank": 125,
-    "window30SecondsPerCve": 185142.85714285713,
-    "window90SecondsPerCve": 486000.0,
-    "totalEvents": 55,
+    "rank": 195,
+    "window30SecondsPerCve": 432000.0,
+    "window90SecondsPerCve": 388800.0,
+    "totalEvents": 61,
     "consistencyScore": 0,
     "consistencyGrade": "F",
-    "consistencyMedianSeconds": 76.5,
-    "consistencyP90Seconds": 6492074.300000002,
-    "percentileFaster": 60
+    "consistencyMedianSeconds": 78.0,
+    "consistencyP90Seconds": 6178070.9,
+    "percentileFaster": 38
   },
   "trend": [
     {
@@ -127,12 +127,18 @@
       "p50IntervalSeconds": 59.0,
       "p90IntervalSeconds": 483581.0000000004,
       "eventCount": 9
+    },
+    {
+      "date": "2026-12-01",
+      "p50IntervalSeconds": 80.5,
+      "p90IntervalSeconds": 1586850.5,
+      "eventCount": 6
     }
   ],
   "metrics": {
-    "p50Seconds": 76.5,
-    "p90Seconds": 6492074.300000002,
-    "trimmedCount": 48
+    "p50Seconds": 78.0,
+    "p90Seconds": 6178070.9,
+    "trimmedCount": 54
   },
   "severity": {
     "summary": {
@@ -142,9 +148,9 @@
         "p90Seconds": 7407070.199999998
       },
       "HIGH": {
-        "count": 30,
-        "medianSeconds": 76.5,
-        "p90Seconds": 5971166.300000001
+        "count": 36,
+        "medianSeconds": 78.0,
+        "p90Seconds": 5023025.5
       }
     },
     "points": [
@@ -525,6 +531,48 @@
         "severity": "HIGH",
         "severityValue": 3,
         "timeToPublishSeconds": 50.0
+      },
+      {
+        "date": "2026-12-03",
+        "cveId": "CVE-2026-92373",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 3173587.0
+      },
+      {
+        "date": "2026-12-03",
+        "cveId": "CVE-2026-111586",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 114.0
+      },
+      {
+        "date": "2026-12-03",
+        "cveId": "CVE-2026-125686",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 60.0
+      },
+      {
+        "date": "2026-12-03",
+        "cveId": "CVE-2026-125687",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 73.0
+      },
+      {
+        "date": "2026-12-03",
+        "cveId": "CVE-2026-125688",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 83.0
+      },
+      {
+        "date": "2026-12-03",
+        "cveId": "CVE-2026-125689",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 78.0
       }
     ]
   },
@@ -533,40 +581,40 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 1005.0407134548275,
-      "totalEvents": 10961,
+      "window30SecondsPerCve": 1008.5603112840467,
+      "totalEvents": 11046,
       "percentileFaster": 100
     },
     {
       "cna": "Linux",
       "slug": "linux",
       "rank": 2,
-      "window30SecondsPerCve": 2170.854271356784,
-      "totalEvents": 15229,
+      "window30SecondsPerCve": 1599.0129549660703,
+      "totalEvents": 15671,
       "percentileFaster": 100
     },
     {
       "cna": "GitHub_M",
       "slug": "github-m",
       "rank": 3,
-      "window30SecondsPerCve": 2191.039729501268,
-      "totalEvents": 23005,
+      "window30SecondsPerCve": 2085.277554304103,
+      "totalEvents": 23104,
       "percentileFaster": 99
     },
     {
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 4,
-      "window30SecondsPerCve": 3172.5826193390453,
-      "totalEvents": 18327,
+      "window30SecondsPerCve": 2989.61937716263,
+      "totalEvents": 18385,
       "percentileFaster": 99
     },
     {
       "cna": "microsoft",
       "slug": "microsoft",
       "rank": 5,
-      "window30SecondsPerCve": 4069.0737833594976,
-      "totalEvents": 7304,
+      "window30SecondsPerCve": 4160.513643659711,
+      "totalEvents": 7306,
       "percentileFaster": 99
     },
     {
@@ -589,24 +637,24 @@
       "cna": "ibm",
       "slug": "ibm",
       "rank": 8,
-      "window30SecondsPerCve": 7101.369863013699,
-      "totalEvents": 5722,
+      "window30SecondsPerCve": 5785.714285714285,
+      "totalEvents": 5805,
       "percentileFaster": 98
     },
     {
       "cna": "apache",
       "slug": "apache",
       "rank": 9,
-      "window30SecondsPerCve": 7363.636363636364,
-      "totalEvents": 3271,
+      "window30SecondsPerCve": 5837.8378378378375,
+      "totalEvents": 3366,
       "percentileFaster": 97
     },
     {
       "cna": "Wordfence",
       "slug": "wordfence",
       "rank": 10,
-      "window30SecondsPerCve": 7737.313432835821,
-      "totalEvents": 8260,
+      "window30SecondsPerCve": 7668.639053254438,
+      "totalEvents": 8273,
       "percentileFaster": 97
     },
     {
@@ -629,8 +677,8 @@
       "cna": "redhat",
       "slug": "redhat",
       "rank": 13,
-      "window30SecondsPerCve": 9290.322580645161,
-      "totalEvents": 7623,
+      "window30SecondsPerCve": 9126.760563380281,
+      "totalEvents": 7635,
       "percentileFaster": 96
     },
     {
@@ -661,8 +709,8 @@
       "cna": "Joomla",
       "slug": "joomla",
       "rank": 17,
-      "window30SecondsPerCve": 15069.767441860466,
-      "totalEvents": 697,
+      "window30SecondsPerCve": 14811.42857142857,
+      "totalEvents": 704,
       "percentileFaster": 95
     },
     {
@@ -674,19 +722,19 @@
       "percentileFaster": 95
     },
     {
-      "cna": "zdi",
-      "slug": "zdi",
+      "cna": "JetBrains",
+      "slug": "jetbrains",
       "rank": 19,
-      "window30SecondsPerCve": 16200.0,
-      "totalEvents": 2624,
+      "window30SecondsPerCve": 15901.840490797545,
+      "totalEvents": 473,
       "percentileFaster": 94
     },
     {
-      "cna": "cisco",
-      "slug": "cisco",
+      "cna": "zdi",
+      "slug": "zdi",
       "rank": 20,
-      "window30SecondsPerCve": 16301.88679245283,
-      "totalEvents": 4000,
+      "window30SecondsPerCve": 16200.0,
+      "totalEvents": 2624,
       "percentileFaster": 94
     }
   ]
