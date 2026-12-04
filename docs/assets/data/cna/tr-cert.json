@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-03T23:50:31.289021+00:00",
+  "generatedAt": "2026-12-04T13:03:24.118948+00:00",
   "cna": {
     "name": "TR-CERT",
     "slug": "tr-cert",
     "rank": 58,
     "window30SecondsPerCve": 55148.936170212764,
     "window90SecondsPerCve": 54377.62237762238,
-    "totalEvents": 923,
+    "totalEvents": 925,
     "consistencyScore": 0,
     "consistencyGrade": "F",
-    "consistencyMedianSeconds": 3858.0,
-    "consistencyP90Seconds": 368748.99999999994,
+    "consistencyMedianSeconds": 3885.0,
+    "consistencyP90Seconds": 368173.0000000001,
     "percentileFaster": 82
   },
   "trend": [
@@ -352,22 +352,22 @@
     },
     {
       "date": "2026-12-01",
-      "p50IntervalSeconds": 44197.5,
-      "p90IntervalSeconds": 86608.0,
-      "eventCount": 6
+      "p50IntervalSeconds": 38889.0,
+      "p90IntervalSeconds": 86571.2,
+      "eventCount": 8
     }
   ],
   "metrics": {
-    "p50Seconds": 3858.0,
-    "p90Seconds": 368748.99999999994,
-    "trimmedCount": 829
+    "p50Seconds": 3885.0,
+    "p90Seconds": 368173.0000000001,
+    "trimmedCount": 831
   },
   "severity": {
     "summary": {
       "CRITICAL": {
-        "count": 297,
-        "medianSeconds": 9738.0,
-        "p90Seconds": 625717.600000002
+        "count": 298,
+        "medianSeconds": 9950.0,
+        "p90Seconds": 619903.2000000007
       },
       "MEDIUM": {
         "count": 303,
@@ -375,9 +375,9 @@
         "p90Seconds": 269094.80000000005
       },
       "HIGH": {
-        "count": 309,
+        "count": 310,
         "medianSeconds": 3069.0,
-        "p90Seconds": 267499.19999999984
+        "p90Seconds": 266278.10000000027
       },
       "NAN": {
         "count": 5,
@@ -6844,6 +6844,20 @@
         "severity": "HIGH",
         "severityValue": 3,
         "timeToPublishSeconds": 85859.0
+      },
+      {
+        "date": "2026-12-04",
+        "cveId": "CVE-2026-137449",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 65493.0
+      },
+      {
+        "date": "2026-12-04",
+        "cveId": "CVE-2026-130609",
+        "severity": "CRITICAL",
+        "severityValue": 4,
+        "timeToPublishSeconds": 12285.0
       }
     ]
   },
@@ -6852,8 +6866,8 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 1008.5603112840467,
-      "totalEvents": 11046,
+      "window30SecondsPerCve": 981.8181818181819,
+      "totalEvents": 11124,
       "percentileFaster": 100
     },
     {
@@ -6876,8 +6890,8 @@
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 4,
-      "window30SecondsPerCve": 2989.61937716263,
-      "totalEvents": 18385,
+      "window30SecondsPerCve": 3060.2125147579695,
+      "totalEvents": 18391,
       "percentileFaster": 99
     },
     {
@@ -6889,19 +6903,19 @@
       "percentileFaster": 99
     },
     {
-      "cna": "Patchstack",
-      "slug": "patchstack",
+      "cna": "oracle",
+      "slug": "oracle",
       "rank": 6,
       "window30SecondsPerCve": 4334.4481605351175,
-      "totalEvents": 14163,
+      "totalEvents": 2951,
       "percentileFaster": 98
     },
     {
-      "cna": "oracle",
-      "slug": "oracle",
+      "cna": "Patchstack",
+      "slug": "patchstack",
       "rank": 7,
-      "window30SecondsPerCve": 4334.4481605351175,
-      "totalEvents": 2951,
+      "window30SecondsPerCve": 4385.786802030457,
+      "totalEvents": 14176,
       "percentileFaster": 98
     },
     {
@@ -6924,8 +6938,8 @@
       "cna": "Wordfence",
       "slug": "wordfence",
       "rank": 10,
-      "window30SecondsPerCve": 7668.639053254438,
-      "totalEvents": 8273,
+      "window30SecondsPerCve": 7646.017699115044,
+      "totalEvents": 8274,
       "percentileFaster": 97
     },
     {
@@ -6941,15 +6955,15 @@
       "slug": "dell",
       "rank": 12,
       "window30SecondsPerCve": 8727.272727272728,
-      "totalEvents": 2427,
+      "totalEvents": 2443,
       "percentileFaster": 96
     },
     {
       "cna": "redhat",
       "slug": "redhat",
       "rank": 13,
-      "window30SecondsPerCve": 9126.760563380281,
-      "totalEvents": 7635,
+      "window30SecondsPerCve": 9062.937062937062,
+      "totalEvents": 7639,
       "percentileFaster": 96
     },
     {
@@ -6980,8 +6994,8 @@
       "cna": "Joomla",
       "slug": "joomla",
       "rank": 17,
-      "window30SecondsPerCve": 14811.42857142857,
-      "totalEvents": 704,
+      "window30SecondsPerCve": 13292.307692307691,
+      "totalEvents": 724,
       "percentileFaster": 95
     },
     {

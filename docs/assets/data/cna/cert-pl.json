@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-03T23:50:25.201619+00:00",
+  "generatedAt": "2026-12-04T13:03:12.965559+00:00",
   "cna": {
     "name": "CERT-PL",
     "slug": "cert-pl",
     "rank": 51,
-    "window30SecondsPerCve": 48905.660377358494,
+    "window30SecondsPerCve": 48000.0,
     "window90SecondsPerCve": 56347.82608695652,
-    "totalEvents": 640,
+    "totalEvents": 641,
     "consistencyScore": 0,
     "consistencyGrade": "F",
-    "consistencyMedianSeconds": 38.0,
-    "consistencyP90Seconds": 507879.60000000027,
+    "consistencyMedianSeconds": 39.0,
+    "consistencyP90Seconds": 507266.30000000016,
     "percentileFaster": 84
   },
   "trend": [
@@ -244,15 +244,15 @@
     },
     {
       "date": "2026-12-01",
-      "p50IntervalSeconds": 362207.0,
-      "p90IntervalSeconds": 362207.0,
-      "eventCount": 1
+      "p50IntervalSeconds": 300195.0,
+      "p90IntervalSeconds": 349804.6,
+      "eventCount": 2
     }
   ],
   "metrics": {
-    "p50Seconds": 38.0,
-    "p90Seconds": 507879.60000000027,
-    "trimmedCount": 575
+    "p50Seconds": 39.0,
+    "p90Seconds": 507266.30000000016,
+    "trimmedCount": 576
   },
   "severity": {
     "summary": {
@@ -267,9 +267,9 @@
         "p90Seconds": 540208.8000000002
       },
       "MEDIUM": {
-        "count": 325,
+        "count": 326,
         "medianSeconds": 25.0,
-        "p90Seconds": 422665.80000000005
+        "p90Seconds": 422545.5
       },
       "LOW": {
         "count": 31,
@@ -4755,6 +4755,13 @@
         "severity": "MEDIUM",
         "severityValue": 2,
         "timeToPublishSeconds": 362207.0
+      },
+      {
+        "date": "2026-12-04",
+        "cveId": "CVE-2026-113585",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 238183.0
       }
     ]
   },
@@ -4763,8 +4770,8 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 1008.5603112840467,
-      "totalEvents": 11046,
+      "window30SecondsPerCve": 981.8181818181819,
+      "totalEvents": 11124,
       "percentileFaster": 100
     },
     {
@@ -4787,8 +4794,8 @@
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 4,
-      "window30SecondsPerCve": 2989.61937716263,
-      "totalEvents": 18385,
+      "window30SecondsPerCve": 3060.2125147579695,
+      "totalEvents": 18391,
       "percentileFaster": 99
     },
     {
@@ -4800,19 +4807,19 @@
       "percentileFaster": 99
     },
     {
-      "cna": "Patchstack",
-      "slug": "patchstack",
+      "cna": "oracle",
+      "slug": "oracle",
       "rank": 6,
       "window30SecondsPerCve": 4334.4481605351175,
-      "totalEvents": 14163,
+      "totalEvents": 2951,
       "percentileFaster": 98
     },
     {
-      "cna": "oracle",
-      "slug": "oracle",
+      "cna": "Patchstack",
+      "slug": "patchstack",
       "rank": 7,
-      "window30SecondsPerCve": 4334.4481605351175,
-      "totalEvents": 2951,
+      "window30SecondsPerCve": 4385.786802030457,
+      "totalEvents": 14176,
       "percentileFaster": 98
     },
     {
@@ -4835,8 +4842,8 @@
       "cna": "Wordfence",
       "slug": "wordfence",
       "rank": 10,
-      "window30SecondsPerCve": 7668.639053254438,
-      "totalEvents": 8273,
+      "window30SecondsPerCve": 7646.017699115044,
+      "totalEvents": 8274,
       "percentileFaster": 97
     },
     {
@@ -4852,15 +4859,15 @@
       "slug": "dell",
       "rank": 12,
       "window30SecondsPerCve": 8727.272727272728,
-      "totalEvents": 2427,
+      "totalEvents": 2443,
       "percentileFaster": 96
     },
     {
       "cna": "redhat",
       "slug": "redhat",
       "rank": 13,
-      "window30SecondsPerCve": 9126.760563380281,
-      "totalEvents": 7635,
+      "window30SecondsPerCve": 9062.937062937062,
+      "totalEvents": 7639,
       "percentileFaster": 96
     },
     {
@@ -4891,8 +4898,8 @@
       "cna": "Joomla",
       "slug": "joomla",
       "rank": 17,
-      "window30SecondsPerCve": 14811.42857142857,
-      "totalEvents": 704,
+      "window30SecondsPerCve": 13292.307692307691,
+      "totalEvents": 724,
       "percentileFaster": 95
     },
     {
