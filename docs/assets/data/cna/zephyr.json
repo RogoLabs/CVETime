@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-06T05:53:37.575132+00:00",
+  "generatedAt": "2026-12-07T06:17:29.784294+00:00",
   "cna": {
     "name": "zephyr",
     "slug": "zephyr",
     "rank": 32,
-    "window30SecondsPerCve": 29454.545454545456,
-    "window90SecondsPerCve": 44434.28571428572,
-    "totalEvents": 406,
+    "window30SecondsPerCve": 30857.14285714286,
+    "window90SecondsPerCve": 43200.0,
+    "totalEvents": 411,
     "consistencyScore": 0,
     "consistencyGrade": "F",
-    "consistencyMedianSeconds": 385.0,
-    "consistencyP90Seconds": 906968.8000000014,
+    "consistencyMedianSeconds": 370.5,
+    "consistencyP90Seconds": 875239.8000000014,
     "percentileFaster": 90
   },
   "trend": [
@@ -280,15 +280,15 @@
     },
     {
       "date": "2026-12-01",
-      "p50IntervalSeconds": 53398.0,
-      "p90IntervalSeconds": 104293.0,
-      "eventCount": 5
+      "p50IntervalSeconds": 2.0,
+      "p90IntervalSeconds": 148480.19999999995,
+      "eventCount": 10
     }
   ],
   "metrics": {
-    "p50Seconds": 385.0,
-    "p90Seconds": 906968.8000000014,
-    "trimmedCount": 384
+    "p50Seconds": 370.5,
+    "p90Seconds": 875239.8000000014,
+    "trimmedCount": 389
   },
   "severity": {
     "summary": {
@@ -303,14 +303,14 @@
         "p90Seconds": 3364314.4
       },
       "MEDIUM": {
-        "count": 206,
-        "medianSeconds": 715.5,
-        "p90Seconds": 519343.5
+        "count": 209,
+        "medianSeconds": 712.0,
+        "p90Seconds": 511472.40000000043
       },
       "HIGH": {
-        "count": 129,
-        "medianSeconds": 906.0,
-        "p90Seconds": 2169145.8000000003
+        "count": 131,
+        "medianSeconds": 673.0,
+        "p90Seconds": 2148000.0
       },
       "LOW": {
         "count": 43,
@@ -3153,6 +3153,41 @@
         "severity": "HIGH",
         "severityValue": 3,
         "timeToPublishSeconds": 137931.0
+      },
+      {
+        "date": "2026-12-06",
+        "cveId": "CVE-2026-107467",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 243423.0
+      },
+      {
+        "date": "2026-12-06",
+        "cveId": "CVE-2026-107468",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 1.0
+      },
+      {
+        "date": "2026-12-06",
+        "cveId": "CVE-2026-93466",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 2.0
+      },
+      {
+        "date": "2026-12-06",
+        "cveId": "CVE-2026-107469",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 1.0
+      },
+      {
+        "date": "2026-12-06",
+        "cveId": "CVE-2026-107470",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 2.0
       }
     ]
   },
@@ -3161,16 +3196,16 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 918.1721572794899,
-      "totalEvents": 11414,
+      "window30SecondsPerCve": 916.5487977369165,
+      "totalEvents": 11461,
       "percentileFaster": 100
     },
     {
       "cna": "Linux",
       "slug": "linux",
       "rank": 2,
-      "window30SecondsPerCve": 1554.889022195561,
-      "totalEvents": 15732,
+      "window30SecondsPerCve": 1288.2703777335985,
+      "totalEvents": 16079,
       "percentileFaster": 100
     },
     {
@@ -3185,16 +3220,16 @@
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 4,
-      "window30SecondsPerCve": 3000.0,
-      "totalEvents": 18452,
+      "window30SecondsPerCve": 2962.285714285714,
+      "totalEvents": 18476,
       "percentileFaster": 99
     },
     {
       "cna": "Patchstack",
       "slug": "patchstack",
       "rank": 5,
-      "window30SecondsPerCve": 3909.502262443439,
-      "totalEvents": 14248,
+      "window30SecondsPerCve": 3880.2395209580836,
+      "totalEvents": 14257,
       "percentileFaster": 99
     },
     {

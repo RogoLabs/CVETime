@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-06T05:53:27.380102+00:00",
+  "generatedAt": "2026-12-07T06:17:19.567957+00:00",
   "cna": {
     "name": "WPScan",
     "slug": "wpscan",
-    "rank": 26,
-    "window30SecondsPerCve": 24000.0,
+    "rank": 29,
+    "window30SecondsPerCve": 25663.366336633662,
     "window90SecondsPerCve": 17474.157303370786,
-    "totalEvents": 3983,
+    "totalEvents": 3986,
     "consistencyScore": 0,
     "consistencyGrade": "F",
     "consistencyMedianSeconds": 1.0,
     "consistencyP90Seconds": 86401.0,
-    "percentileFaster": 92
+    "percentileFaster": 91
   },
   "trend": [
     {
@@ -430,32 +430,32 @@
     },
     {
       "date": "2026-12-01",
-      "p50IntervalSeconds": 86399.0,
-      "p90IntervalSeconds": 190079.6000000001,
-      "eventCount": 7
+      "p50IntervalSeconds": 43200.0,
+      "p90IntervalSeconds": 112319.8999999999,
+      "eventCount": 10
     }
   ],
   "metrics": {
     "p50Seconds": 1.0,
     "p90Seconds": 86401.0,
-    "trimmedCount": 3784
+    "trimmedCount": 3787
   },
   "severity": {
     "summary": {
       "NAN": {
-        "count": 1615,
+        "count": 1611,
         "medianSeconds": 2.0,
-        "p90Seconds": 15.600000000000136
+        "p90Seconds": 15.0
       },
       "MEDIUM": {
-        "count": 1655,
+        "count": 1661,
         "medianSeconds": 1.0,
         "p90Seconds": 172796.0
       },
       "HIGH": {
-        "count": 450,
+        "count": 451,
         "medianSeconds": 1.0,
-        "p90Seconds": 172795.1
+        "p90Seconds": 172795.0
       },
       "CRITICAL": {
         "count": 128,
@@ -28318,29 +28318,50 @@
       {
         "date": "2026-12-04",
         "cveId": "CVE-2026-132063",
-        "severity": "NAN",
-        "severityValue": -1,
+        "severity": "MEDIUM",
+        "severityValue": 2,
         "timeToPublishSeconds": 86399.0
       },
       {
         "date": "2026-12-05",
         "cveId": "CVE-2026-103328",
-        "severity": "NAN",
-        "severityValue": -1,
+        "severity": "MEDIUM",
+        "severityValue": 2,
         "timeToPublishSeconds": 86400.0
       },
       {
         "date": "2026-12-05",
         "cveId": "CVE-2026-137773",
-        "severity": "NAN",
-        "severityValue": -1,
+        "severity": "MEDIUM",
+        "severityValue": 2,
         "timeToPublishSeconds": 2.0
       },
       {
         "date": "2026-12-05",
         "cveId": "CVE-2026-94248",
-        "severity": "NAN",
-        "severityValue": -1,
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 1.0
+      },
+      {
+        "date": "2026-12-06",
+        "cveId": "CVE-2026-104640",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 86398.0
+      },
+      {
+        "date": "2026-12-06",
+        "cveId": "CVE-2026-128903",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 1.0
+      },
+      {
+        "date": "2026-12-06",
+        "cveId": "CVE-2026-118419",
+        "severity": "HIGH",
+        "severityValue": 3,
         "timeToPublishSeconds": 1.0
       }
     ]
@@ -28350,16 +28371,16 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 918.1721572794899,
-      "totalEvents": 11414,
+      "window30SecondsPerCve": 916.5487977369165,
+      "totalEvents": 11461,
       "percentileFaster": 100
     },
     {
       "cna": "Linux",
       "slug": "linux",
       "rank": 2,
-      "window30SecondsPerCve": 1554.889022195561,
-      "totalEvents": 15732,
+      "window30SecondsPerCve": 1288.2703777335985,
+      "totalEvents": 16079,
       "percentileFaster": 100
     },
     {
@@ -28374,16 +28395,16 @@
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 4,
-      "window30SecondsPerCve": 3000.0,
-      "totalEvents": 18452,
+      "window30SecondsPerCve": 2962.285714285714,
+      "totalEvents": 18476,
       "percentileFaster": 99
     },
     {
       "cna": "Patchstack",
       "slug": "patchstack",
       "rank": 5,
-      "window30SecondsPerCve": 3909.502262443439,
-      "totalEvents": 14248,
+      "window30SecondsPerCve": 3880.2395209580836,
+      "totalEvents": 14257,
       "percentileFaster": 99
     },
     {

@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-06T05:53:19.804890+00:00",
+  "generatedAt": "2026-12-07T06:17:11.915000+00:00",
   "cna": {
     "name": "CPANSec",
     "slug": "cpansec",
-    "rank": 37,
-    "window30SecondsPerCve": 34105.26315789474,
-    "window90SecondsPerCve": 32810.126582278484,
-    "totalEvents": 544,
+    "rank": 36,
+    "window30SecondsPerCve": 33662.33766233766,
+    "window90SecondsPerCve": 32535.564853556487,
+    "totalEvents": 546,
     "consistencyScore": 0,
     "consistencyGrade": "F",
     "consistencyMedianSeconds": 733.0,
-    "consistencyP90Seconds": 232174.80000000005,
-    "percentileFaster": 88
+    "consistencyP90Seconds": 231563.60000000006,
+    "percentileFaster": 89
   },
   "trend": [
     {
@@ -143,14 +143,14 @@
     {
       "date": "2026-12-01",
       "p50IntervalSeconds": 413.0,
-      "p90IntervalSeconds": 43923.099999999846,
-      "eventCount": 10
+      "p90IntervalSeconds": 36396.400000000016,
+      "eventCount": 12
     }
   ],
   "metrics": {
     "p50Seconds": 733.0,
-    "p90Seconds": 232174.80000000005,
-    "trimmedCount": 487
+    "p90Seconds": 231563.60000000006,
+    "trimmedCount": 489
   },
   "severity": {
     "summary": {
@@ -175,9 +175,9 @@
         "p90Seconds": 3769.0
       },
       "NAN": {
-        "count": 10,
+        "count": 12,
         "medianSeconds": 413.0,
-        "p90Seconds": 43923.099999999846
+        "p90Seconds": 36396.400000000016
       }
     },
     "points": [
@@ -3981,6 +3981,20 @@
         "severity": "NAN",
         "severityValue": -1,
         "timeToPublishSeconds": 272.0
+      },
+      {
+        "date": "2026-12-06",
+        "cveId": "CVE-2026-136756",
+        "severity": "NAN",
+        "severityValue": -1,
+        "timeToPublishSeconds": 40296.0
+      },
+      {
+        "date": "2026-12-06",
+        "cveId": "CVE-2026-145760",
+        "severity": "NAN",
+        "severityValue": -1,
+        "timeToPublishSeconds": 33.0
       }
     ]
   },
@@ -3989,16 +4003,16 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 918.1721572794899,
-      "totalEvents": 11414,
+      "window30SecondsPerCve": 916.5487977369165,
+      "totalEvents": 11461,
       "percentileFaster": 100
     },
     {
       "cna": "Linux",
       "slug": "linux",
       "rank": 2,
-      "window30SecondsPerCve": 1554.889022195561,
-      "totalEvents": 15732,
+      "window30SecondsPerCve": 1288.2703777335985,
+      "totalEvents": 16079,
       "percentileFaster": 100
     },
     {
@@ -4013,16 +4027,16 @@
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 4,
-      "window30SecondsPerCve": 3000.0,
-      "totalEvents": 18452,
+      "window30SecondsPerCve": 2962.285714285714,
+      "totalEvents": 18476,
       "percentileFaster": 99
     },
     {
       "cna": "Patchstack",
       "slug": "patchstack",
       "rank": 5,
-      "window30SecondsPerCve": 3909.502262443439,
-      "totalEvents": 14248,
+      "window30SecondsPerCve": 3880.2395209580836,
+      "totalEvents": 14257,
       "percentileFaster": 99
     },
     {

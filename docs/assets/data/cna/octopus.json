@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-06T05:53:24.036803+00:00",
+  "generatedAt": "2026-12-07T06:17:16.195923+00:00",
   "cna": {
     "name": "Octopus",
     "slug": "octopus",
-    "rank": 126,
-    "window30SecondsPerCve": 185142.85714285713,
-    "window90SecondsPerCve": 338086.95652173914,
-    "totalEvents": 91,
+    "rank": 134,
+    "window30SecondsPerCve": 199384.61538461538,
+    "window90SecondsPerCve": 324000.0,
+    "totalEvents": 92,
     "consistencyScore": 0,
     "consistencyGrade": "F",
-    "consistencyMedianSeconds": 692145.0,
-    "consistencyP90Seconds": 4869170.000000001,
-    "percentileFaster": 60
+    "consistencyMedianSeconds": 693090.0,
+    "consistencyP90Seconds": 4855801.0,
+    "percentileFaster": 58
   },
   "trend": [
     {
@@ -235,12 +235,18 @@
       "p50IntervalSeconds": 862.0,
       "p90IntervalSeconds": 657680.2000000002,
       "eventCount": 12
+    },
+    {
+      "date": "2026-12-01",
+      "p50IntervalSeconds": 906726.0,
+      "p90IntervalSeconds": 906726.0,
+      "eventCount": 1
     }
   ],
   "metrics": {
-    "p50Seconds": 692145.0,
-    "p90Seconds": 4869170.000000001,
-    "trimmedCount": 81
+    "p50Seconds": 693090.0,
+    "p90Seconds": 4855801.0,
+    "trimmedCount": 82
   },
   "severity": {
     "summary": {
@@ -260,9 +266,9 @@
         "p90Seconds": 915840.0
       },
       "HIGH": {
-        "count": 25,
-        "medianSeconds": 259200.0,
-        "p90Seconds": 2225469.6000000006
+        "count": 26,
+        "medianSeconds": 349624.0,
+        "p90Seconds": 2200158.0
       },
       "LOW": {
         "count": 9,
@@ -900,6 +906,13 @@
         "severity": "MEDIUM",
         "severityValue": 2,
         "timeToPublishSeconds": 693090.0
+      },
+      {
+        "date": "2026-12-06",
+        "cveId": "CVE-2026-144700",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 906726.0
       }
     ]
   },
@@ -908,16 +921,16 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 918.1721572794899,
-      "totalEvents": 11414,
+      "window30SecondsPerCve": 916.5487977369165,
+      "totalEvents": 11461,
       "percentileFaster": 100
     },
     {
       "cna": "Linux",
       "slug": "linux",
       "rank": 2,
-      "window30SecondsPerCve": 1554.889022195561,
-      "totalEvents": 15732,
+      "window30SecondsPerCve": 1288.2703777335985,
+      "totalEvents": 16079,
       "percentileFaster": 100
     },
     {
@@ -932,16 +945,16 @@
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 4,
-      "window30SecondsPerCve": 3000.0,
-      "totalEvents": 18452,
+      "window30SecondsPerCve": 2962.285714285714,
+      "totalEvents": 18476,
       "percentileFaster": 99
     },
     {
       "cna": "Patchstack",
       "slug": "patchstack",
       "rank": 5,
-      "window30SecondsPerCve": 3909.502262443439,
-      "totalEvents": 14248,
+      "window30SecondsPerCve": 3880.2395209580836,
+      "totalEvents": 14257,
       "percentileFaster": 99
     },
     {
