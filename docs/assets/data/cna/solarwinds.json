@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-08T09:55:18.485731+00:00",
+  "generatedAt": "2026-12-09T09:43:41.128614+00:00",
   "cna": {
     "name": "SolarWinds",
     "slug": "solarwinds",
-    "rank": 102,
-    "window30SecondsPerCve": 123428.57142857143,
-    "window90SecondsPerCve": 277714.28571428574,
-    "totalEvents": 213,
+    "rank": 109,
+    "window30SecondsPerCve": 136421.05263157896,
+    "window90SecondsPerCve": 268137.9310344828,
+    "totalEvents": 214,
     "consistencyScore": 0,
     "consistencyGrade": "F",
-    "consistencyMedianSeconds": 260.5,
-    "consistencyP90Seconds": 2839902.300000001,
-    "percentileFaster": 68
+    "consistencyMedianSeconds": 274.0,
+    "consistencyP90Seconds": 2814889.600000003,
+    "percentileFaster": 65
   },
   "trend": [
     {
@@ -307,19 +307,25 @@
       "p50IntervalSeconds": 44.0,
       "p90IntervalSeconds": 370.0,
       "eventCount": 21
+    },
+    {
+      "date": "2026-12-01",
+      "p50IntervalSeconds": 1211348.0,
+      "p90IntervalSeconds": 1211348.0,
+      "eventCount": 1
     }
   ],
   "metrics": {
-    "p50Seconds": 260.5,
-    "p90Seconds": 2839902.300000001,
-    "trimmedCount": 191
+    "p50Seconds": 274.0,
+    "p90Seconds": 2814889.600000003,
+    "trimmedCount": 192
   },
   "severity": {
     "summary": {
       "MEDIUM": {
-        "count": 68,
-        "medianSeconds": 238062.5,
-        "p90Seconds": 2689826.100000001
+        "count": 69,
+        "medianSeconds": 258009.0,
+        "p90Seconds": 2664813.400000001
       },
       "HIGH": {
         "count": 85,
@@ -1821,6 +1827,13 @@
         "severity": "MEDIUM",
         "severityValue": 2,
         "timeToPublishSeconds": 20.0
+      },
+      {
+        "date": "2026-12-08",
+        "cveId": "CVE-2026-127237",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 1211348.0
       }
     ]
   },
@@ -1829,8 +1842,8 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 895.9557552713446,
-      "totalEvents": 11534,
+      "window30SecondsPerCve": 887.9753340184994,
+      "totalEvents": 11701,
       "percentileFaster": 100
     },
     {
@@ -1842,35 +1855,35 @@
       "percentileFaster": 100
     },
     {
+      "cna": "microsoft",
+      "slug": "microsoft",
+      "rank": 3,
+      "window30SecondsPerCve": 2136.850783182193,
+      "totalEvents": 7897,
+      "percentileFaster": 99
+    },
+    {
       "cna": "GitHub_M",
       "slug": "github-m",
-      "rank": 3,
-      "window30SecondsPerCve": 2417.910447761194,
-      "totalEvents": 23208,
+      "rank": 4,
+      "window30SecondsPerCve": 2213.492741246798,
+      "totalEvents": 23307,
       "percentileFaster": 99
     },
     {
       "cna": "VulDB",
       "slug": "vuldb",
-      "rank": 4,
-      "window30SecondsPerCve": 2867.2566371681414,
-      "totalEvents": 18523,
-      "percentileFaster": 99
-    },
-    {
-      "cna": "microsoft",
-      "slug": "microsoft",
       "rank": 5,
-      "window30SecondsPerCve": 4160.513643659711,
-      "totalEvents": 7307,
+      "window30SecondsPerCve": 2848.3516483516482,
+      "totalEvents": 18551,
       "percentileFaster": 99
     },
     {
       "cna": "Patchstack",
       "slug": "patchstack",
       "rank": 6,
-      "window30SecondsPerCve": 4194.174757281553,
-      "totalEvents": 14299,
+      "window30SecondsPerCve": 3851.411589895988,
+      "totalEvents": 14357,
       "percentileFaster": 98
     },
     {
@@ -1909,32 +1922,32 @@
       "cna": "dell",
       "slug": "dell",
       "rank": 11,
-      "window30SecondsPerCve": 7975.384615384615,
-      "totalEvents": 2471,
+      "window30SecondsPerCve": 7950.920245398773,
+      "totalEvents": 2472,
       "percentileFaster": 97
     },
     {
       "cna": "Wordfence",
       "slug": "wordfence",
       "rank": 12,
-      "window30SecondsPerCve": 8786.440677966102,
-      "totalEvents": 8296,
+      "window30SecondsPerCve": 8668.896321070235,
+      "totalEvents": 8300,
       "percentileFaster": 96
     },
     {
       "cna": "redhat",
       "slug": "redhat",
       "rank": 13,
-      "window30SecondsPerCve": 9931.034482758621,
-      "totalEvents": 7655,
+      "window30SecondsPerCve": 9425.454545454546,
+      "totalEvents": 7669,
       "percentileFaster": 96
     },
     {
-      "cna": "mozilla",
-      "slug": "mozilla",
+      "cna": "adobe",
+      "slug": "adobe",
       "rank": 14,
-      "window30SecondsPerCve": 10579.591836734693,
-      "totalEvents": 1558,
+      "window30SecondsPerCve": 11076.923076923076,
+      "totalEvents": 4779,
       "percentileFaster": 96
     },
     {
@@ -1946,9 +1959,17 @@
       "percentileFaster": 96
     },
     {
+      "cna": "mozilla",
+      "slug": "mozilla",
+      "rank": 16,
+      "window30SecondsPerCve": 12284.36018957346,
+      "totalEvents": 1598,
+      "percentileFaster": 95
+    },
+    {
       "cna": "Google_Devices",
       "slug": "google-devices",
-      "rank": 16,
+      "rank": 17,
       "window30SecondsPerCve": 12461.538461538461,
       "totalEvents": 495,
       "percentileFaster": 95
@@ -1956,33 +1977,25 @@
     {
       "cna": "juniper",
       "slug": "juniper",
-      "rank": 17,
+      "rank": 18,
       "window30SecondsPerCve": 15157.894736842105,
       "totalEvents": 792,
-      "percentileFaster": 95
-    },
-    {
-      "cna": "zdi",
-      "slug": "zdi",
-      "rank": 18,
-      "window30SecondsPerCve": 16200.0,
-      "totalEvents": 2624,
       "percentileFaster": 95
     },
     {
       "cna": "Hitachi",
       "slug": "hitachi",
       "rank": 19,
-      "window30SecondsPerCve": 16301.88679245283,
-      "totalEvents": 262,
+      "window30SecondsPerCve": 15804.878048780487,
+      "totalEvents": 267,
       "percentileFaster": 94
     },
     {
-      "cna": "cisco",
-      "slug": "cisco",
+      "cna": "zdi",
+      "slug": "zdi",
       "rank": 20,
-      "window30SecondsPerCve": 16301.88679245283,
-      "totalEvents": 4000,
+      "window30SecondsPerCve": 16200.0,
+      "totalEvents": 2624,
       "percentileFaster": 94
     }
   ]
