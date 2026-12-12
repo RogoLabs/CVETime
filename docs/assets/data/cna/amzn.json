@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-11T13:44:06.297523+00:00",
+  "generatedAt": "2026-12-12T13:47:04.170557+00:00",
   "cna": {
     "name": "AMZN",
     "slug": "amzn",
-    "rank": 69,
-    "window30SecondsPerCve": 64800.0,
-    "window90SecondsPerCve": 71339.4495412844,
-    "totalEvents": 285,
+    "rank": 78,
+    "window30SecondsPerCve": 76235.29411764706,
+    "window90SecondsPerCve": 73358.49056603774,
+    "totalEvents": 287,
     "consistencyScore": 0,
     "consistencyGrade": "F",
     "consistencyMedianSeconds": 39756.0,
-    "consistencyP90Seconds": 543036.9000000003,
-    "percentileFaster": 78
+    "consistencyP90Seconds": 540113.5,
+    "percentileFaster": 76
   },
   "trend": [
     {
@@ -161,14 +161,14 @@
     {
       "date": "2026-12-01",
       "p50IntervalSeconds": 1988.0,
-      "p90IntervalSeconds": 86445.0,
-      "eventCount": 11
+      "p90IntervalSeconds": 161295.40000000008,
+      "eventCount": 13
     }
   ],
   "metrics": {
     "p50Seconds": 39756.0,
-    "p90Seconds": 543036.9000000003,
-    "trimmedCount": 255
+    "p90Seconds": 540113.5,
+    "trimmedCount": 256
   },
   "severity": {
     "summary": {
@@ -178,9 +178,9 @@
         "p90Seconds": 433494.5
       },
       "HIGH": {
-        "count": 155,
+        "count": 157,
         "medianSeconds": 74896.0,
-        "p90Seconds": 512253.7999999999
+        "p90Seconds": 508260.2000000001
       },
       "CRITICAL": {
         "count": 23,
@@ -2176,6 +2176,20 @@
         "severity": "HIGH",
         "severityValue": 3,
         "timeToPublishSeconds": 86386.0
+      },
+      {
+        "date": "2026-12-11",
+        "cveId": "CVE-2026-149916",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 180008.0
+      },
+      {
+        "date": "2026-12-11",
+        "cveId": "CVE-2026-150127",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 25.0
       }
     ]
   },
@@ -2184,8 +2198,8 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 799.0135635018496,
-      "totalEvents": 12177,
+      "window30SecondsPerCve": 773.9623768289041,
+      "totalEvents": 12332,
       "percentileFaster": 100
     },
     {
@@ -2200,24 +2214,24 @@
       "cna": "GitHub_M",
       "slug": "github-m",
       "rank": 3,
-      "window30SecondsPerCve": 2129.827444535744,
-      "totalEvents": 23472,
+      "window30SecondsPerCve": 2103.896103896104,
+      "totalEvents": 23544,
       "percentileFaster": 99
     },
     {
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 4,
-      "window30SecondsPerCve": 2928.813559322034,
-      "totalEvents": 18580,
+      "window30SecondsPerCve": 2922.209695603157,
+      "totalEvents": 18589,
       "percentileFaster": 99
     },
     {
       "cna": "Patchstack",
       "slug": "patchstack",
       "rank": 5,
-      "window30SecondsPerCve": 3851.411589895988,
-      "totalEvents": 14431,
+      "window30SecondsPerCve": 3857.1428571428573,
+      "totalEvents": 14450,
       "percentileFaster": 99
     },
     {
@@ -2248,8 +2262,8 @@
       "cna": "Wordfence",
       "slug": "wordfence",
       "rank": 9,
-      "window30SecondsPerCve": 7062.670299727521,
-      "totalEvents": 8381,
+      "window30SecondsPerCve": 6821.0526315789475,
+      "totalEvents": 8395,
       "percentileFaster": 97
     },
     {
@@ -2269,19 +2283,19 @@
       "percentileFaster": 97
     },
     {
-      "cna": "apache",
-      "slug": "apache",
+      "cna": "redhat",
+      "slug": "redhat",
       "rank": 12,
-      "window30SecondsPerCve": 8202.531645569621,
-      "totalEvents": 3395,
+      "window30SecondsPerCve": 8024.767801857585,
+      "totalEvents": 7771,
       "percentileFaster": 97
     },
     {
-      "cna": "redhat",
-      "slug": "redhat",
+      "cna": "apache",
+      "slug": "apache",
       "rank": 13,
-      "window30SecondsPerCve": 8281.15015974441,
-      "totalEvents": 7749,
+      "window30SecondsPerCve": 8968.858131487888,
+      "totalEvents": 3398,
       "percentileFaster": 96
     },
     {
