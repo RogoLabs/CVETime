@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-20T03:44:54.032892+00:00",
+  "generatedAt": "2026-12-21T04:01:00.567107+00:00",
   "cna": {
     "name": "CPANSec",
     "slug": "cpansec",
-    "rank": 23,
-    "window30SecondsPerCve": 18382.978723404256,
+    "rank": 26,
+    "window30SecondsPerCve": 19343.283582089553,
     "window90SecondsPerCve": 25246.753246753247,
-    "totalEvents": 627,
+    "totalEvents": 628,
     "consistencyScore": 0,
     "consistencyGrade": "F",
-    "consistencyMedianSeconds": 434.0,
-    "consistencyP90Seconds": 209822.0,
-    "percentileFaster": 93
+    "consistencyMedianSeconds": 443.0,
+    "consistencyP90Seconds": 209522.59999999992,
+    "percentileFaster": 92
   },
   "trend": [
     {
@@ -142,15 +142,15 @@
     },
     {
       "date": "2026-12-01",
-      "p50IntervalSeconds": 16.0,
-      "p90IntervalSeconds": 56685.59999999994,
-      "eventCount": 93
+      "p50IntervalSeconds": 16.5,
+      "p90IntervalSeconds": 64966.20000000002,
+      "eventCount": 94
     }
   ],
   "metrics": {
-    "p50Seconds": 434.0,
-    "p90Seconds": 209822.0,
-    "trimmedCount": 562
+    "p50Seconds": 443.0,
+    "p90Seconds": 209522.59999999992,
+    "trimmedCount": 563
   },
   "severity": {
     "summary": {
@@ -175,9 +175,9 @@
         "p90Seconds": 3756.5
       },
       "NAN": {
-        "count": 13,
+        "count": 14,
         "medianSeconds": 9.0,
-        "p90Seconds": 70053.00000000006
+        "p90Seconds": 90812.0
       }
     },
     "points": [
@@ -4562,6 +4562,13 @@
         "severity": "NAN",
         "severityValue": -1,
         "timeToPublishSeconds": 87564.0
+      },
+      {
+        "date": "2026-12-20",
+        "cveId": "CVE-2026-151779",
+        "severity": "NAN",
+        "severityValue": -1,
+        "timeToPublishSeconds": 157037.0
       }
     ]
   },
@@ -4570,8 +4577,8 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 709.35960591133,
-      "totalEvents": 13249,
+      "window30SecondsPerCve": 705.1142546245919,
+      "totalEvents": 13304,
       "percentileFaster": 100
     },
     {
@@ -4586,8 +4593,8 @@
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 3,
-      "window30SecondsPerCve": 2136.850783182193,
-      "totalEvents": 19004,
+      "window30SecondsPerCve": 2053.8827258320125,
+      "totalEvents": 19094,
       "percentileFaster": 99
     },
     {
@@ -4602,8 +4609,8 @@
       "cna": "Patchstack",
       "slug": "patchstack",
       "rank": 5,
-      "window30SecondsPerCve": 3211.895910780669,
-      "totalEvents": 14698,
+      "window30SecondsPerCve": 3335.907335907336,
+      "totalEvents": 14709,
       "percentileFaster": 99
     },
     {
@@ -4711,19 +4718,19 @@
       "percentileFaster": 95
     },
     {
-      "cna": "zdi",
-      "slug": "zdi",
+      "cna": "AISLE",
+      "slug": "aisle",
       "rank": 19,
-      "window30SecondsPerCve": 17632.65306122449,
-      "totalEvents": 2656,
+      "window30SecondsPerCve": 17395.973154362415,
+      "totalEvents": 149,
       "percentileFaster": 94
     },
     {
-      "cna": "CIRCL",
-      "slug": "circl",
+      "cna": "zdi",
+      "slug": "zdi",
       "rank": 20,
-      "window30SecondsPerCve": 17753.424657534248,
-      "totalEvents": 406,
+      "window30SecondsPerCve": 17632.65306122449,
+      "totalEvents": 2656,
       "percentileFaster": 94
     }
   ]
