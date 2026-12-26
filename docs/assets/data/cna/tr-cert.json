@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-25T04:43:41.109353+00:00",
+  "generatedAt": "2026-12-26T04:41:37.655631+00:00",
   "cna": {
     "name": "TR-CERT",
     "slug": "tr-cert",
-    "rank": 56,
-    "window30SecondsPerCve": 49846.153846153844,
-    "window90SecondsPerCve": 54377.62237762238,
-    "totalEvents": 958,
+    "rank": 62,
+    "window30SecondsPerCve": 56347.82608695652,
+    "window90SecondsPerCve": 53627.58620689655,
+    "totalEvents": 962,
     "consistencyScore": 0,
     "consistencyGrade": "F",
     "consistencyMedianSeconds": 3875.0,
-    "consistencyP90Seconds": 354078.8,
-    "percentileFaster": 83
+    "consistencyP90Seconds": 353366.0,
+    "percentileFaster": 81
   },
   "trend": [
     {
@@ -352,15 +352,15 @@
     },
     {
       "date": "2026-12-01",
-      "p50IntervalSeconds": 5443.0,
-      "p90IntervalSeconds": 170515.0,
-      "eventCount": 41
+      "p50IntervalSeconds": 4273.0,
+      "p90IntervalSeconds": 169240.6,
+      "eventCount": 45
     }
   ],
   "metrics": {
     "p50Seconds": 3875.0,
-    "p90Seconds": 354078.8,
-    "trimmedCount": 861
+    "p90Seconds": 353366.0,
+    "trimmedCount": 865
   },
   "severity": {
     "summary": {
@@ -370,9 +370,9 @@
         "p90Seconds": 600842.4000000001
       },
       "MEDIUM": {
-        "count": 316,
-        "medianSeconds": 3204.5,
-        "p90Seconds": 264454.0
+        "count": 319,
+        "medianSeconds": 3206.0,
+        "p90Seconds": 263109.99999999994
       },
       "HIGH": {
         "count": 324,
@@ -380,9 +380,9 @@
         "p90Seconds": 262376.3
       },
       "LOW": {
-        "count": 8,
-        "medianSeconds": 10016.5,
-        "p90Seconds": 417342.89999999985
+        "count": 9,
+        "medianSeconds": 4025.0,
+        "p90Seconds": 329340.60000000015
       },
       "NAN": {
         "count": 4,
@@ -7089,6 +7089,34 @@
         "severity": "MEDIUM",
         "severityValue": 2,
         "timeToPublishSeconds": 1828.0
+      },
+      {
+        "date": "2026-12-25",
+        "cveId": "CVE-2026-127070",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 167329.0
+      },
+      {
+        "date": "2026-12-25",
+        "cveId": "CVE-2026-132134",
+        "severity": "LOW",
+        "severityValue": 1,
+        "timeToPublishSeconds": 966.0
+      },
+      {
+        "date": "2026-12-25",
+        "cveId": "CVE-2026-146950",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 4273.0
+      },
+      {
+        "date": "2026-12-25",
+        "cveId": "CVE-2026-155565",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 210.0
       }
     ]
   },
@@ -7097,8 +7125,8 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 672.1991701244814,
-      "totalEvents": 14015,
+      "window30SecondsPerCve": 689.1784099973411,
+      "totalEvents": 14086,
       "percentileFaster": 100
     },
     {
@@ -7113,24 +7141,24 @@
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 3,
-      "window30SecondsPerCve": 1898.901098901099,
-      "totalEvents": 19325,
+      "window30SecondsPerCve": 1874.1865509761387,
+      "totalEvents": 19353,
       "percentileFaster": 99
     },
     {
       "cna": "GitHub_M",
       "slug": "github-m",
       "rank": 4,
-      "window30SecondsPerCve": 2848.3516483516482,
-      "totalEvents": 23722,
+      "window30SecondsPerCve": 2979.310344827586,
+      "totalEvents": 23728,
       "percentileFaster": 99
     },
     {
       "cna": "Patchstack",
       "slug": "patchstack",
       "rank": 5,
-      "window30SecondsPerCve": 3003.476245654693,
-      "totalEvents": 14871,
+      "window30SecondsPerCve": 3285.171102661597,
+      "totalEvents": 14906,
       "percentileFaster": 99
     },
     {
@@ -7246,11 +7274,11 @@
       "percentileFaster": 94
     },
     {
-      "cna": "EEF",
-      "slug": "eef",
+      "cna": "mitre",
+      "slug": "mitre",
       "rank": 20,
-      "window30SecondsPerCve": 17632.65306122449,
-      "totalEvents": 554,
+      "window30SecondsPerCve": 17165.562913907284,
+      "totalEvents": 38034,
       "percentileFaster": 94
     }
   ]

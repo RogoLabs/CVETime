@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-25T04:43:47.266333+00:00",
+  "generatedAt": "2026-12-26T04:41:45.910725+00:00",
   "cna": {
     "name": "jpcert",
     "slug": "jpcert",
-    "rank": 62,
-    "window30SecondsPerCve": 55148.936170212764,
-    "window90SecondsPerCve": 63737.70491803279,
-    "totalEvents": 2033,
+    "rank": 60,
+    "window30SecondsPerCve": 54000.0,
+    "window90SecondsPerCve": 63219.51219512195,
+    "totalEvents": 2034,
     "consistencyScore": 0,
     "consistencyGrade": "F",
     "consistencyMedianSeconds": 7200.0,
-    "consistencyP90Seconds": 734789.7000000008,
-    "percentileFaster": 81
+    "consistencyP90Seconds": 733946.3999999997,
+    "percentileFaster": 82
   },
   "trend": [
     {
@@ -1102,15 +1102,15 @@
     },
     {
       "date": "2026-12-01",
-      "p50IntervalSeconds": 8386.0,
-      "p90IntervalSeconds": 157484.0,
-      "eventCount": 41
+      "p50IntervalSeconds": 9196.0,
+      "p90IntervalSeconds": 152253.89999999994,
+      "eventCount": 42
     }
   ],
   "metrics": {
     "p50Seconds": 7200.0,
-    "p90Seconds": 734789.7000000008,
-    "trimmedCount": 1931
+    "p90Seconds": 733946.3999999997,
+    "trimmedCount": 1932
   },
   "severity": {
     "summary": {
@@ -1125,9 +1125,9 @@
         "p90Seconds": 428027.5
       },
       "MEDIUM": {
-        "count": 489,
-        "medianSeconds": 513.0,
-        "p90Seconds": 362113.5999999999
+        "count": 490,
+        "medianSeconds": 537.0,
+        "p90Seconds": 361650.8000000001
       },
       "CRITICAL": {
         "count": 74,
@@ -15364,6 +15364,13 @@
         "severity": "MEDIUM",
         "severityValue": 2,
         "timeToPublishSeconds": 10006.0
+      },
+      {
+        "date": "2026-12-25",
+        "cveId": "CVE-2026-158846",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 13749.0
       }
     ]
   },
@@ -15372,8 +15379,8 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 672.1991701244814,
-      "totalEvents": 14015,
+      "window30SecondsPerCve": 689.1784099973411,
+      "totalEvents": 14086,
       "percentileFaster": 100
     },
     {
@@ -15388,24 +15395,24 @@
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 3,
-      "window30SecondsPerCve": 1898.901098901099,
-      "totalEvents": 19325,
+      "window30SecondsPerCve": 1874.1865509761387,
+      "totalEvents": 19353,
       "percentileFaster": 99
     },
     {
       "cna": "GitHub_M",
       "slug": "github-m",
       "rank": 4,
-      "window30SecondsPerCve": 2848.3516483516482,
-      "totalEvents": 23722,
+      "window30SecondsPerCve": 2979.310344827586,
+      "totalEvents": 23728,
       "percentileFaster": 99
     },
     {
       "cna": "Patchstack",
       "slug": "patchstack",
       "rank": 5,
-      "window30SecondsPerCve": 3003.476245654693,
-      "totalEvents": 14871,
+      "window30SecondsPerCve": 3285.171102661597,
+      "totalEvents": 14906,
       "percentileFaster": 99
     },
     {
@@ -15521,11 +15528,11 @@
       "percentileFaster": 94
     },
     {
-      "cna": "EEF",
-      "slug": "eef",
+      "cna": "mitre",
+      "slug": "mitre",
       "rank": 20,
-      "window30SecondsPerCve": 17632.65306122449,
-      "totalEvents": 554,
+      "window30SecondsPerCve": 17165.562913907284,
+      "totalEvents": 38034,
       "percentileFaster": 94
     }
   ]

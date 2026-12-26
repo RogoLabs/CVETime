@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-25T04:43:46.378155+00:00",
+  "generatedAt": "2026-12-26T04:41:44.718686+00:00",
   "cna": {
     "name": "huawei",
     "slug": "huawei",
-    "rank": 77,
-    "window30SecondsPerCve": 66461.53846153847,
+    "rank": 74,
+    "window30SecondsPerCve": 64800.0,
     "window90SecondsPerCve": 136421.05263157896,
-    "totalEvents": 1662,
+    "totalEvents": 1663,
     "consistencyScore": 0,
     "consistencyGrade": "F",
     "consistencyMedianSeconds": 119.0,
-    "consistencyP90Seconds": 349200.0,
-    "percentileFaster": 76
+    "consistencyP90Seconds": 350910.0000000002,
+    "percentileFaster": 77
   },
   "trend": [
     {
@@ -634,15 +634,15 @@
     },
     {
       "date": "2026-12-01",
-      "p50IntervalSeconds": 129.0,
-      "p90IntervalSeconds": 678.4000000000016,
-      "eventCount": 39
+      "p50IntervalSeconds": 129.5,
+      "p90IntervalSeconds": 1890.7000000000112,
+      "eventCount": 40
     }
   ],
   "metrics": {
     "p50Seconds": 119.0,
-    "p90Seconds": 349200.0,
-    "trimmedCount": 1578
+    "p90Seconds": 350910.0000000002,
+    "trimmedCount": 1494
   },
   "severity": {
     "summary": {
@@ -652,9 +652,9 @@
         "p90Seconds": 590431.5
       },
       "HIGH": {
-        "count": 216,
-        "medianSeconds": 103.5,
-        "p90Seconds": 505403.5
+        "count": 217,
+        "medianSeconds": 104.0,
+        "p90Seconds": 594644.8000000007
       },
       "CRITICAL": {
         "count": 29,
@@ -12299,6 +12299,13 @@
         "severity": "MEDIUM",
         "severityValue": 2,
         "timeToPublishSeconds": 83.0
+      },
+      {
+        "date": "2026-12-25",
+        "cveId": "CVE-2026-94234",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 1403097.0
       }
     ]
   },
@@ -12307,8 +12314,8 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 672.1991701244814,
-      "totalEvents": 14015,
+      "window30SecondsPerCve": 689.1784099973411,
+      "totalEvents": 14086,
       "percentileFaster": 100
     },
     {
@@ -12323,24 +12330,24 @@
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 3,
-      "window30SecondsPerCve": 1898.901098901099,
-      "totalEvents": 19325,
+      "window30SecondsPerCve": 1874.1865509761387,
+      "totalEvents": 19353,
       "percentileFaster": 99
     },
     {
       "cna": "GitHub_M",
       "slug": "github-m",
       "rank": 4,
-      "window30SecondsPerCve": 2848.3516483516482,
-      "totalEvents": 23722,
+      "window30SecondsPerCve": 2979.310344827586,
+      "totalEvents": 23728,
       "percentileFaster": 99
     },
     {
       "cna": "Patchstack",
       "slug": "patchstack",
       "rank": 5,
-      "window30SecondsPerCve": 3003.476245654693,
-      "totalEvents": 14871,
+      "window30SecondsPerCve": 3285.171102661597,
+      "totalEvents": 14906,
       "percentileFaster": 99
     },
     {
@@ -12456,11 +12463,11 @@
       "percentileFaster": 94
     },
     {
-      "cna": "EEF",
-      "slug": "eef",
+      "cna": "mitre",
+      "slug": "mitre",
       "rank": 20,
-      "window30SecondsPerCve": 17632.65306122449,
-      "totalEvents": 554,
+      "window30SecondsPerCve": 17165.562913907284,
+      "totalEvents": 38034,
       "percentileFaster": 94
     }
   ]
