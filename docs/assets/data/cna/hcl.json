@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-28T04:51:30.677609+00:00",
+  "generatedAt": "2026-12-29T06:02:13.609223+00:00",
   "cna": {
     "name": "HCL",
     "slug": "hcl",
-    "rank": 65,
-    "window30SecondsPerCve": 57600.0,
-    "window90SecondsPerCve": 75495.14563106796,
-    "totalEvents": 722,
+    "rank": 63,
+    "window30SecondsPerCve": 56347.82608695652,
+    "window90SecondsPerCve": 74057.14285714286,
+    "totalEvents": 725,
     "consistencyScore": 0,
     "consistencyGrade": "F",
-    "consistencyMedianSeconds": 1355.0,
-    "consistencyP90Seconds": 782084.0,
-    "percentileFaster": 80
+    "consistencyMedianSeconds": 1352.0,
+    "consistencyP90Seconds": 779262.8000000004,
+    "percentileFaster": 81
   },
   "trend": [
     {
@@ -430,15 +430,15 @@
     },
     {
       "date": "2026-12-01",
-      "p50IntervalSeconds": 1301.0,
-      "p90IntervalSeconds": 187995.39999999997,
-      "eventCount": 29
+      "p50IntervalSeconds": 1272.5,
+      "p90IntervalSeconds": 227410.30000000013,
+      "eventCount": 32
     }
   ],
   "metrics": {
-    "p50Seconds": 1355.0,
-    "p90Seconds": 782084.0,
-    "trimmedCount": 650
+    "p50Seconds": 1352.0,
+    "p90Seconds": 779262.8000000004,
+    "trimmedCount": 652
   },
   "severity": {
     "summary": {
@@ -448,9 +448,9 @@
         "p90Seconds": 3658716.200000003
       },
       "MEDIUM": {
-        "count": 331,
-        "medianSeconds": 1503.0,
-        "p90Seconds": 704824.0
+        "count": 332,
+        "medianSeconds": 1480.0,
+        "p90Seconds": 703766.4000000004
       },
       "LOW": {
         "count": 223,
@@ -463,9 +463,9 @@
         "p90Seconds": 770676.5
       },
       "CRITICAL": {
-        "count": 18,
+        "count": 20,
         "medianSeconds": 26697.5,
-        "p90Seconds": 356170.0000000001
+        "p90Seconds": 500528.80000000005
       }
     },
     "points": [
@@ -5515,6 +5515,27 @@
         "severity": "HIGH",
         "severityValue": 3,
         "timeToPublishSeconds": 72243.0
+      },
+      {
+        "date": "2026-12-28",
+        "cveId": "CVE-2026-140889",
+        "severity": "CRITICAL",
+        "severityValue": 4,
+        "timeToPublishSeconds": 536734.0
+      },
+      {
+        "date": "2026-12-28",
+        "cveId": "CVE-2026-140888",
+        "severity": "CRITICAL",
+        "severityValue": 4,
+        "timeToPublishSeconds": 91.0
+      },
+      {
+        "date": "2026-12-28",
+        "cveId": "CVE-2026-140887",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 91.0
       }
     ]
   },
@@ -5523,8 +5544,8 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 690.463505594033,
-      "totalEvents": 14261,
+      "window30SecondsPerCve": 669.4214876033058,
+      "totalEvents": 14409,
       "percentileFaster": 100
     },
     {
@@ -5539,24 +5560,24 @@
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 3,
-      "window30SecondsPerCve": 1836.9950389794471,
-      "totalEvents": 19464,
+      "window30SecondsPerCve": 1824.0675580577058,
+      "totalEvents": 19474,
       "percentileFaster": 99
     },
     {
       "cna": "GitHub_M",
       "slug": "github-m",
       "rank": 4,
-      "window30SecondsPerCve": 2979.310344827586,
-      "totalEvents": 23728,
+      "window30SecondsPerCve": 2760.3833865814695,
+      "totalEvents": 23797,
       "percentileFaster": 99
     },
     {
       "cna": "Patchstack",
       "slug": "patchstack",
       "rank": 5,
-      "window30SecondsPerCve": 3203.955500618047,
-      "totalEvents": 14957,
+      "window30SecondsPerCve": 3149.453219927096,
+      "totalEvents": 14971,
       "percentileFaster": 99
     },
     {
@@ -5571,16 +5592,16 @@
       "cna": "apache",
       "slug": "apache",
       "rank": 7,
-      "window30SecondsPerCve": 5003.861003861004,
-      "totalEvents": 3738,
+      "window30SecondsPerCve": 4747.252747252747,
+      "totalEvents": 3766,
       "percentileFaster": 98
     },
     {
       "cna": "redhat",
       "slug": "redhat",
       "rank": 8,
-      "window30SecondsPerCve": 5122.529644268775,
-      "totalEvents": 8029,
+      "window30SecondsPerCve": 5562.231759656653,
+      "totalEvents": 8030,
       "percentileFaster": 98
     },
     {
@@ -5595,8 +5616,8 @@
       "cna": "Joomla",
       "slug": "joomla",
       "rank": 10,
-      "window30SecondsPerCve": 8554.455445544554,
-      "totalEvents": 953,
+      "window30SecondsPerCve": 8176.656151419558,
+      "totalEvents": 970,
       "percentileFaster": 97
     },
     {
@@ -5619,16 +5640,16 @@
       "cna": "CPANSec",
       "slug": "cpansec",
       "rank": 13,
-      "window30SecondsPerCve": 12960.0,
-      "totalEvents": 703,
+      "window30SecondsPerCve": 10125.0,
+      "totalEvents": 759,
       "percentileFaster": 96
     },
     {
       "cna": "mitre",
       "slug": "mitre",
       "rank": 14,
-      "window30SecondsPerCve": 13025.125628140704,
-      "totalEvents": 38089,
+      "window30SecondsPerCve": 10125.0,
+      "totalEvents": 38148,
       "percentileFaster": 96
     },
     {
