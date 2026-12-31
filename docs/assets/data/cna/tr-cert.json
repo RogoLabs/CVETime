@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-30T05:01:24.900699+00:00",
+  "generatedAt": "2026-12-31T05:04:26.209887+00:00",
   "cna": {
     "name": "TR-CERT",
     "slug": "tr-cert",
-    "rank": 58,
-    "window30SecondsPerCve": 48905.660377358494,
-    "window90SecondsPerCve": 57176.470588235294,
-    "totalEvents": 969,
+    "rank": 57,
+    "window30SecondsPerCve": 48000.0,
+    "window90SecondsPerCve": 56347.82608695652,
+    "totalEvents": 971,
     "consistencyScore": 0,
     "consistencyGrade": "F",
     "consistencyMedianSeconds": 3858.0,
-    "consistencyP90Seconds": 348755.10000000044,
-    "percentileFaster": 82
+    "consistencyP90Seconds": 347437.7000000001,
+    "percentileFaster": 83
   },
   "trend": [
     {
@@ -353,14 +353,14 @@
     {
       "date": "2026-12-01",
       "p50IntervalSeconds": 3794.0,
-      "p90IntervalSeconds": 170196.4,
-      "eventCount": 52
+      "p90IntervalSeconds": 169559.2,
+      "eventCount": 54
     }
   ],
   "metrics": {
     "p50Seconds": 3858.0,
-    "p90Seconds": 348755.10000000044,
-    "trimmedCount": 870
+    "p90Seconds": 347437.7000000001,
+    "trimmedCount": 872
   },
   "severity": {
     "summary": {
@@ -370,14 +370,14 @@
         "p90Seconds": 599629.2000000001
       },
       "MEDIUM": {
-        "count": 322,
-        "medianSeconds": 3212.0,
-        "p90Seconds": 261863.10000000012
+        "count": 323,
+        "medianSeconds": 3206.0,
+        "p90Seconds": 261512.20000000004
       },
       "HIGH": {
-        "count": 325,
-        "medianSeconds": 3069.0,
-        "p90Seconds": 262176.4
+        "count": 326,
+        "medianSeconds": 3074.0,
+        "p90Seconds": 261976.5
       },
       "LOW": {
         "count": 9,
@@ -7166,6 +7166,20 @@
         "severity": "MEDIUM",
         "severityValue": 2,
         "timeToPublishSeconds": 2455.0
+      },
+      {
+        "date": "2026-12-30",
+        "cveId": "CVE-2026-95694",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 83052.0
+      },
+      {
+        "date": "2026-12-30",
+        "cveId": "CVE-2026-133712",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 1872.0
       }
     ]
   },
@@ -7174,40 +7188,40 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 640.7911001236093,
-      "totalEvents": 14605,
+      "window30SecondsPerCve": 615.6769596199525,
+      "totalEvents": 14805,
       "percentileFaster": 100
     },
     {
       "cna": "Linux",
       "slug": "linux",
       "rank": 2,
-      "window30SecondsPerCve": 1164.943820224719,
-      "totalEvents": 16743,
+      "window30SecondsPerCve": 1710.8910891089108,
+      "totalEvents": 16744,
       "percentileFaster": 100
     },
     {
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 3,
-      "window30SecondsPerCve": 1966.6160849772382,
-      "totalEvents": 19516,
+      "window30SecondsPerCve": 1954.7511312217196,
+      "totalEvents": 19608,
       "percentileFaster": 99
     },
     {
       "cna": "GitHub_M",
       "slug": "github-m",
       "rank": 4,
-      "window30SecondsPerCve": 2592.0,
-      "totalEvents": 23858,
+      "window30SecondsPerCve": 2680.4550155118923,
+      "totalEvents": 23887,
       "percentileFaster": 99
     },
     {
       "cna": "Patchstack",
       "slug": "patchstack",
       "rank": 5,
-      "window30SecondsPerCve": 3024.5040840140023,
-      "totalEvents": 15005,
+      "window30SecondsPerCve": 2955.5302166476627,
+      "totalEvents": 15036,
       "percentileFaster": 99
     },
     {
@@ -7230,8 +7244,8 @@
       "cna": "redhat",
       "slug": "redhat",
       "rank": 8,
-      "window30SecondsPerCve": 5468.354430379747,
-      "totalEvents": 8038,
+      "window30SecondsPerCve": 5491.525423728814,
+      "totalEvents": 8053,
       "percentileFaster": 98
     },
     {
@@ -7267,19 +7281,19 @@
       "percentileFaster": 97
     },
     {
-      "cna": "ibm",
-      "slug": "ibm",
+      "cna": "mitre",
+      "slug": "mitre",
       "rank": 13,
-      "window30SecondsPerCve": 9671.641791044776,
-      "totalEvents": 5989,
+      "window30SecondsPerCve": 9635.687732342007,
+      "totalEvents": 38167,
       "percentileFaster": 96
     },
     {
-      "cna": "mitre",
-      "slug": "mitre",
+      "cna": "ibm",
+      "slug": "ibm",
       "rank": 14,
-      "window30SecondsPerCve": 10285.714285714286,
-      "totalEvents": 38150,
+      "window30SecondsPerCve": 9671.641791044776,
+      "totalEvents": 5989,
       "percentileFaster": 96
     },
     {
