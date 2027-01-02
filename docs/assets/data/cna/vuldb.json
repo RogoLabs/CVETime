@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2027-01-01T05:28:58.022590+00:00",
+  "generatedAt": "2027-01-02T04:57:01.869372+00:00",
   "cna": {
     "name": "VulDB",
     "slug": "vuldb",
     "rank": 3,
-    "window30SecondsPerCve": 1905.8823529411766,
-    "window90SecondsPerCve": 2637.720488466757,
-    "totalEvents": 19674,
+    "window30SecondsPerCve": 1912.9151291512915,
+    "window90SecondsPerCve": 2623.481781376518,
+    "totalEvents": 19696,
     "consistencyScore": 0,
     "consistencyGrade": "F",
-    "consistencyMedianSeconds": 1783.0,
-    "consistencyP90Seconds": 8099.799999999999,
+    "consistencyMedianSeconds": 1774.0,
+    "consistencyP90Seconds": 8099.600000000002,
     "percentileFaster": 99
   },
   "trend": [
@@ -361,23 +361,29 @@
       "p50IntervalSeconds": 901.0,
       "p90IntervalSeconds": 1801.0,
       "eventCount": 1410
+    },
+    {
+      "date": "2027-01-01",
+      "p50IntervalSeconds": 902.0,
+      "p90IntervalSeconds": 3601.9,
+      "eventCount": 22
     }
   ],
   "metrics": {
-    "p50Seconds": 1783.0,
-    "p90Seconds": 8099.799999999999,
-    "trimmedCount": 18149
+    "p50Seconds": 1774.0,
+    "p90Seconds": 8099.600000000002,
+    "trimmedCount": 18170
   },
   "severity": {
     "summary": {
       "LOW": {
-        "count": 1380,
+        "count": 1381,
         "medianSeconds": 1800.0,
-        "p90Seconds": 36983.40000000011
+        "p90Seconds": 36900.0
       },
       "MEDIUM": {
-        "count": 15521,
-        "medianSeconds": 1791.0,
+        "count": 15539,
+        "medianSeconds": 1790.0,
         "p90Seconds": 7200.0
       },
       "NAN": {
@@ -386,14 +392,14 @@
         "p90Seconds": 45191.000000000015
       },
       "HIGH": {
-        "count": 1975,
+        "count": 1976,
         "medianSeconds": 1798.0,
         "p90Seconds": 7201.0
       },
       "CRITICAL": {
-        "count": 762,
-        "medianSeconds": 903.0,
-        "p90Seconds": 2707.8
+        "count": 764,
+        "medianSeconds": 902.5,
+        "p90Seconds": 2707.4
       }
     },
     "points": [
@@ -138107,6 +138113,160 @@
         "severity": "CRITICAL",
         "severityValue": 4,
         "timeToPublishSeconds": 901.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163791",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 63904.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163792",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 3601.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163793",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 3602.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163794",
+        "severity": "LOW",
+        "severityValue": 1,
+        "timeToPublishSeconds": 896.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163795",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 2696.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163796",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 902.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163797",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 905.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163798",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 895.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163799",
+        "severity": "CRITICAL",
+        "severityValue": 4,
+        "timeToPublishSeconds": 899.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163800",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 902.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163801",
+        "severity": "HIGH",
+        "severityValue": 3,
+        "timeToPublishSeconds": 896.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163802",
+        "severity": "CRITICAL",
+        "severityValue": 4,
+        "timeToPublishSeconds": 902.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163803",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 902.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163804",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 899.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163805",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 897.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163806",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 901.0
+      },
+      {
+        "date": "2027-01-01",
+        "cveId": "CVE-2026-163807",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 899.0
+      },
+      {
+        "date": "2027-01-02",
+        "cveId": "CVE-2026-163808",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 16208.0
+      },
+      {
+        "date": "2027-01-02",
+        "cveId": "CVE-2026-163809",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 896.0
+      },
+      {
+        "date": "2027-01-02",
+        "cveId": "CVE-2026-163810",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 896.0
+      },
+      {
+        "date": "2027-01-02",
+        "cveId": "CVE-2026-163811",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 902.0
+      },
+      {
+        "date": "2027-01-02",
+        "cveId": "CVE-2026-163812",
+        "severity": "MEDIUM",
+        "severityValue": 2,
+        "timeToPublishSeconds": 2709.0
       }
     ]
   },
@@ -138115,8 +138275,8 @@
       "cna": "VulnCheck",
       "slug": "vulncheck",
       "rank": 1,
-      "window30SecondsPerCve": 607.5949367088608,
-      "totalEvents": 15011,
+      "window30SecondsPerCve": 622.4783861671469,
+      "totalEvents": 15138,
       "percentileFaster": 100
     },
     {
@@ -138131,8 +138291,8 @@
       "cna": "VulDB",
       "slug": "vuldb",
       "rank": 3,
-      "window30SecondsPerCve": 1905.8823529411766,
-      "totalEvents": 19674,
+      "window30SecondsPerCve": 1912.9151291512915,
+      "totalEvents": 19696,
       "percentileFaster": 99
     },
     {
@@ -138147,8 +138307,8 @@
       "cna": "Patchstack",
       "slug": "patchstack",
       "rank": 5,
-      "window30SecondsPerCve": 2775.1605995717346,
-      "totalEvents": 15094,
+      "window30SecondsPerCve": 2731.2961011591146,
+      "totalEvents": 15112,
       "percentileFaster": 99
     },
     {
@@ -138176,51 +138336,51 @@
       "percentileFaster": 98
     },
     {
-      "cna": "Wordfence",
-      "slug": "wordfence",
-      "rank": 9,
-      "window30SecondsPerCve": 7280.898876404494,
-      "totalEvents": 8503,
-      "percentileFaster": 98
-    },
-    {
       "cna": "CPANSec",
       "slug": "cpansec",
-      "rank": 10,
+      "rank": 9,
       "window30SecondsPerCve": 7601.173020527859,
       "totalEvents": 875,
-      "percentileFaster": 97
+      "percentileFaster": 98
     },
     {
       "cna": "Joomla",
       "slug": "joomla",
-      "rank": 11,
-      "window30SecondsPerCve": 7807.22891566265,
-      "totalEvents": 1009,
+      "rank": 10,
+      "window30SecondsPerCve": 8281.15015974441,
+      "totalEvents": 1010,
       "percentileFaster": 97
     },
     {
       "cna": "mitre",
       "slug": "mitre",
-      "rank": 12,
-      "window30SecondsPerCve": 8756.756756756757,
-      "totalEvents": 38195,
+      "rank": 11,
+      "window30SecondsPerCve": 8415.584415584415,
+      "totalEvents": 38207,
       "percentileFaster": 97
     },
     {
       "cna": "dell",
       "slug": "dell",
-      "rank": 13,
+      "rank": 12,
       "window30SecondsPerCve": 9062.937062937062,
       "totalEvents": 2541,
-      "percentileFaster": 96
+      "percentileFaster": 97
     },
     {
       "cna": "ibm",
       "slug": "ibm",
-      "rank": 14,
+      "rank": 13,
       "window30SecondsPerCve": 9671.641791044776,
       "totalEvents": 5989,
+      "percentileFaster": 96
+    },
+    {
+      "cna": "Wordfence",
+      "slug": "wordfence",
+      "rank": 14,
+      "window30SecondsPerCve": 10579.591836734693,
+      "totalEvents": 8505,
       "percentileFaster": 96
     },
     {
